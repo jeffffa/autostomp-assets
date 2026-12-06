@@ -1,6 +1,6 @@
 {
   "esp32": {
-    "current_version": "0.2.69",
+    "current_version": "0.2.70",
     "releases": [
       {
         "version": "0.1.2",
@@ -246,11 +246,18 @@
         "release_date": "2026-10-26",
         "notes": "Deleting a sound no longer leaves the app waiting on \"Reclaiming space\", and the sound list loads again if the connection drops during an upload.",
         "size": 1045424
+      },
+      {
+        "version": "0.2.70",
+        "bin_url": "https://cdn.jsdelivr.net/gh/jeffffa/autostomp-assets@main/firmware/esp32/esp32-v0.2.70.bin",
+        "release_date": "2026-12-08",
+        "notes": "Sounds and pedal updates upload several times faster with the latest app. The pedal switches itself off before the battery runs too low, and it charges to 8.2 V so the battery lasts more years. The battery level now also shows on the pedal's display.",
+        "size": 1049520
       }
     ]
   },
   "autostomp": {
-    "current_version": "1.0.17",
+    "current_version": "1.0.18",
     "releases": [
       {
         "version": "0.0.1",
@@ -384,11 +391,18 @@
         "release_date": "2026-10-26",
         "notes": "Sounds now live in 16 numbered slots. Deleting or replacing a sound frees its slot right away, with no Compact needed, and the selected sound stays selected when another sound is deleted. This update erases the sounds on the pedal once: upload them again from Library or Upload in the app.",
         "size": 121712
+      },
+      {
+        "version": "1.0.18",
+        "bin_url": "https://raw.githubusercontent.com/jeffffa/autostomp-assets/main/firmware/autostomp/AutoStomp-v1.0.18.bin",
+        "release_date": "2026-12-08",
+        "notes": "The pedal shows the battery level on its display, and the beat LED glows red when about 45 minutes of battery are left. The beat LED now fades out after each stomp. Sounds recorded at 44.1 kHz, like most of the sound library, now play all the way to their end.",
+        "size": 127440
       }
     ]
   },
   "pedal": {
-    "current_version": "1.0.17",
+    "current_version": "1.0.18",
     "releases": [
       {
         "version": "1.0.14",
@@ -410,6 +424,13 @@
         "autostomp": "1.0.17",
         "release_date": "2026-10-26",
         "notes": "Sounds now live in 16 numbered slots, and deleting or replacing a sound frees its slot right away. Important: this update erases the sounds on the pedal once. Upload them again from Library or Upload in the app."
+      },
+      {
+        "version": "1.0.18",
+        "esp32": "0.2.70",
+        "autostomp": "1.0.18",
+        "release_date": "2026-12-08",
+        "notes": "Battery level on the pedal's display, a red beat LED about 45 minutes before the battery runs out, and the pedal switches off before the battery gets too low. It charges a little less full (8.2 V) so the battery lasts more years. With the latest app, sounds and pedal updates upload several times faster. Library sounds now play all the way to their end."
       }
     ]
   }
